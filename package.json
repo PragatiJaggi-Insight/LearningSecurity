@@ -4,7 +4,8 @@
   "description": "TaskTracker API security demo for the Day 4 lab.",
   "dependencies": {
     "express": "^4.19.2",
-    "lodash": "4.17.15"
+    "lodash": "4.17.15",
+    "minimist": "0.0.8"
   },
   "license": "MIT"
 }
