@@ -1,0 +1,19 @@
+﻿# Dependency review - posts a PR comment summarizing dependency risk added by a PR,
+# BEFORE merge. Docs: https://docs.github.com/code-security/supply-chain-security
+name: Dependency Review
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: write   # needed to post the summary comment on the PR
+
+jobs:
+  dependency-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/dependency-review-action@v4
+        with:
+          comment-summary-in-pr: always
